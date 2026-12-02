@@ -3,7 +3,7 @@ payload:
   - '+.fc2ppvdb.com'
   - '+.mypikpak.com'
   - '+.ouo.io'
-  - '+.openrouter.ai'
+#  - '+.openrouter.ai'
   - '+.cloudapi.vip'
   - 'chat.cloudapi.vip'
   - 'annas-archive.*'
