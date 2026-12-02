@@ -5,6 +5,8 @@ payload:
   - yacd.metacubex.one
   - board.zash.run.place
 # Special
+  - '+.glados.rocks'
+  - '+.glados.cloud'
   - shangxidq.com
   - api.apiyi.com
   - wxghnn.yau96.com
