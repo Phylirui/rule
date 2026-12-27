@@ -1,0 +1,22 @@
+payload:
+  # ---- Teams 专属域名（官方 required）----
+  - DOMAIN-SUFFIX,teams.microsoft.com
+  - DOMAIN-SUFFIX,teams.cloud.microsoft
+  - DOMAIN-SUFFIX,lync.com
+  - DOMAIN-SUFFIX,skype.com
+  - DOMAIN-SUFFIX,keydelivery.mediaservices.windows.net
+  - DOMAIN-SUFFIX,streaming.mediaservices.windows.net
+  - DOMAIN,aka.ms
+  - DOMAIN,adl.windows.com          # 可选，Teams 客户端更新
+  # ---- 新版 Teams 通用域（官方 Common 184）----
+  - DOMAIN-SUFFIX,cloud.microsoft
+  # ---- Teams 媒体/服务 IP 段（含 IPv6）----
+  - IP-CIDR,52.112.0.0/14,no-resolve
+  - IP-CIDR,52.122.0.0/15,no-resolve
+  - IP-CIDR6,2603:1027::/48,no-resolve
+  - IP-CIDR6,2603:1037::/48,no-resolve
+  - IP-CIDR6,2603:1047::/48,no-resolve
+  - IP-CIDR6,2603:1057::/48,no-resolve
+  - IP-CIDR6,2603:1063::/38,no-resolve
+  - IP-CIDR6,2620:1ec:6::/48,no-resolve
+  - IP-CIDR6,2620:1ec:40::/42,no-resolve
