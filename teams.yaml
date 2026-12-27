@@ -20,3 +20,15 @@ payload:
   - IP-CIDR6,2603:1063::/38,no-resolve
   - IP-CIDR6,2620:1ec:6::/48,no-resolve
   - IP-CIDR6,2620:1ec:40::/42,no-resolve
+  # ---- 以下为可选：登录/Office/分享等公共依赖（摘自官方 Common 服务区）----
+   - DOMAIN-SUFFIX,office.net
+   - DOMAIN-SUFFIX,office.com
+   - DOMAIN-SUFFIX,office365.com
+   - DOMAIN-SUFFIX,officeapps.live.com
+   - DOMAIN-SUFFIX,microsoftonline.com
+   - DOMAIN-SUFFIX,msauth.net
+   - DOMAIN-SUFFIX,msftauth.net
+   - DOMAIN-SUFFIX,auth.microsoft.com
+   - DOMAIN-SUFFIX,sharepoint.com
+   - DOMAIN-SUFFIX,sharepointonline.com
+   - DOMAIN-SUFFIX,microsoftusercontent.com
